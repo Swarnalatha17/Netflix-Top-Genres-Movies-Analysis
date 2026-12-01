@@ -45,6 +45,10 @@ The project uses `netflix_titles.csv`, which contains information about Netflix 
 4. Keep the notebook and CSV file in the same directory.
 5. Open the notebook and run the cells in order.
 
+## Top 10 Genres on Netflix
+
+![Top 10 Genres on Netflix](top-10-netflix-genres.png)
+
 ## Key Findings
 
 - International Movies and Dramas are among the most frequently listed genres in the dataset.
